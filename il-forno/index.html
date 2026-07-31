@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Il Forno — Pizza napolitana al horno de leña</title>
+<meta name="description" content="Il Forno: pizza napolitana artesanal cocida en horno de leña. Reserva tu mesa o llama directamente.">
+<meta name="theme-color" content="#241712">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<a class="skip-link" href="#reservas">Ir a reservas</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#inicio" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="30" height="30"><path d="M24 4c-2 6-9 9-9 17a9 9 0 0018 0c0-4-2-6-3-8 .5 3-1 5-2.5 5C29 18 30 13 27 8c0 3-1 4-2.5 3C23 9 25 6 24 4z" fill="currentColor"/></svg>
+      </span>
+      <span class="brand-word">Il Forno</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#historia" class="nav-link">Historia</a></li>
+        <li><a href="#menu" class="nav-link">Menú</a></li>
+        <li><a href="#ambiente" class="nav-link">Ambiente</a></li>
+        <li><a href="#reservas" class="nav-link">Reservas</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+34910456789" class="btn btn-ghost header-call">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1.1L6.6 10.8z" fill="currentColor"/></svg>
+        <span>910 45 67 89</span>
+      </a>
+      <a href="#reservas" class="btn btn-primary header-reserve">Reservar mesa</a>
+    </div>
+
+    <button class="burger" id="burgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li style="--i:0"><a href="#inicio" class="mobile-link">Inicio</a></li>
+    <li style="--i:1"><a href="#historia" class="mobile-link">Historia</a></li>
+    <li style="--i:2"><a href="#menu" class="mobile-link">Menú</a></li>
+    <li style="--i:3"><a href="#ambiente" class="mobile-link">Ambiente</a></li>
+    <li style="--i:4"><a href="#reservas" class="mobile-link">Reservas</a></li>
+    <li style="--i:5"><a href="#contacto" class="mobile-link">Contacto</a></li>
+  </ul>
+  <div class="mobile-nav-actions" style="--i:6">
+    <a href="tel:+34910456789" class="btn btn-ghost-light">📞 Llamar ahora</a>
+    <a href="#reservas" class="btn btn-primary">Reservar mesa</a>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero" id="inicio">
+    <div class="hero-embers" id="heroEmbers" aria-hidden="true"></div>
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <svg class="hero-line-art hero-line-art--wheat" viewBox="0 0 200 400" aria-hidden="true">
+      <path d="M100 380 L100 40" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 60 C70 50 55 25 60 5 C85 15 95 35 100 60Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 60 C130 50 145 25 140 5 C115 15 105 35 100 60Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 110 C70 100 55 75 60 55 C85 65 95 85 100 110Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 110 C130 100 145 75 140 55 C115 65 105 85 100 110Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 160 C70 150 55 125 60 105 C85 115 95 135 100 160Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M100 160 C130 150 145 125 140 105 C115 115 105 135 100 160Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+    </svg>
+
+    <div class="hero-content">
+      <p class="hero-kicker reveal-up" style="--d:0">Horno de leña · Nápoles 1987</p>
+      <h1 class="hero-title">
+        <span class="line reveal-up" style="--d:1">Il</span>
+        <span class="line reveal-up italic" style="--d:2">Forno</span>
+      </h1>
+      <p class="hero-sub reveal-up" style="--d:3">Masa madre de 48 horas, tomate San Marzano y 600°C de leña de encina. Así hacemos pizza desde siempre.</p>
+      <div class="hero-cta reveal-up" style="--d:4">
+        <a href="#reservas" class="btn btn-primary btn-lg">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2c-3 0-6 3-6 8 0 4 2.6 6.4 5 7.6.4.2.9-.1.9-.6v-2.4c-1.4.3-1.7-.6-1.7-.6-.2-.6-.6-.8-.6-.8-.5-.3.1-.3.1-.3.5 0 .9.5.9.5.5 1 1.4.7 1.7.5.1-.4.2-.7.4-.9-1.5-.2-3-.8-3-3.4 0-.8.3-1.4.7-1.9-.1-.2-.3-1 .1-2 0 0 .6-.2 1.9.7.5-.2 1.1-.2 1.7-.2.6 0 1.2.1 1.7.2 1.3-.9 1.9-.7 1.9-.7.4 1 .2 1.8.1 2 .4.5.7 1.1.7 1.9 0 2.6-1.5 3.2-3 3.4.2.2.4.6.4 1.3v1.9c0 .5.4.8.9.6 2.4-1.2 5-3.6 5-7.6 0-5-3-8-6-8-1 0-2 .2-3 .6C13 2.2 12 2 12 2z" fill="currentColor" opacity="0"/><path d="M12 3.2c4 0 7 3.6 7 8.3 0 5.4-4.6 9-8.6 10.3a.7.7 0 01-.8-.7v-3.3c0-1.7-.6-2.8-1.2-3.4 4-.4 6.6-1.9 6.6-6.8 0-1.4-.5-2.5-1.4-3.4.1-.4.6-1.7-.1-3.5 0 0-1.1-.3-3.6 1.3a12.5 12.5 0 00-6.6 0C1.4 1 .3 1.3.3 1.3c-.7 1.8-.2 3.1-.1 3.5A5 5 0 00-1.2 8.2c0 4.9 2.6 6.4 6.6 6.8-.4.4-.8 1-.9 2-1 .3-1.9.4-2.6-.3-.6-.7-1.2-.8-1.2-.8" fill="none"/></svg>
+          Reservar mesa
+        </a>
+        <a href="tel:+34910456789" class="btn btn-outline-light btn-lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1.1L6.6 10.8z" fill="currentColor"/></svg>
+          Llamar ahora
+        </a>
+      </div>
+    </div>
+
+    <a href="#historia" class="scroll-cue" aria-label="Bajar">
+      <span></span>
+    </a>
+  </section>
+
+  <section class="stats-strip" aria-label="Datos de Il Forno">
+    <div class="stat" data-count="38"><span class="stat-num">0</span><span class="stat-suffix"></span><p>años horneando</p></div>
+    <div class="stat" data-count="48"><span class="stat-num">0</span><span class="stat-suffix">h</span><p>de fermentación</p></div>
+    <div class="stat" data-count="600"><span class="stat-num">0</span><span class="stat-suffix">°</span><p>en el horno de leña</p></div>
+    <div class="stat" data-count="12"><span class="stat-num">0</span><span class="stat-suffix"></span><p>pizzas de autor</p></div>
+  </section>
+
+  <section class="historia" id="historia">
+    <div class="historia-grid">
+      <div class="historia-text reveal-left">
+        <p class="eyebrow">Nuestra historia</p>
+        <h2>De Nápoles a tu mesa, sin atajos</h2>
+        <p>Il Forno nació en 1987 con un horno de piedra traído de Nápoles y una regla que nunca hemos roto: la masa se hace con tiempo, no con prisa. Dejamos fermentar cada bola 48 horas antes de estirarla a mano.</p>
+        <p class="historia-more" id="historiaMore">Usamos harina de trigo blando, tomate San Marzano D.O.P., mozzarella fior di latte y leña de encina que llevamos al horno a más de 600°C. El resultado: una pizza con el borde alveolado, ligera y con carácter — la que nuestra abuela Rosa hacía cada domingo.</p>
+        <button class="link-btn" id="historiaToggle" aria-expanded="false" aria-controls="historiaMore">Leer más <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="historia-visual reveal-right" aria-hidden="true">
+        <div class="oven">
+          <div class="oven-glow"></div>
+          <div class="oven-flame f1"></div>
+          <div class="oven-flame f2"></div>
+          <div class="oven-flame f3"></div>
+          <div class="oven-ring"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-section" id="menu">
+    <p class="eyebrow center">La carta</p>
+    <h2 class="section-title center">Nuestras pizzas de autor</h2>
+    <p class="section-sub center">Todas nacen de la misma masa madre de 48h. Cambia lo de arriba, no el alma.</p>
+
+    <div class="menu-grid">
+      <article class="pizza-card reveal-up">
+        <div class="pizza-icon pizza-margherita" aria-hidden="true"></div>
+        <h3>Margherita D.O.P.</h3>
+        <p>Tomate San Marzano, fior di latte, albahaca fresca, aceite de oliva virgen extra.</p>
+        <span class="price">12€</span>
+      </article>
+      <article class="pizza-card reveal-up" style="--d:1">
+        <div class="pizza-icon pizza-tartufo" aria-hidden="true"></div>
+        <h3>Tartufo e Funghi</h3>
+        <p>Crema de trufa, champiñón portobello, provola ahumada, rúcula.</p>
+        <span class="price">16€</span>
+      </article>
+      <article class="pizza-card reveal-up" style="--d:2">
+        <div class="pizza-icon pizza-diavola" aria-hidden="true"></div>
+        <h3>Diavola Piccante</h3>
+        <p>Salami picante, 'nduja calabresa, miel cruda, guindilla fresca.</p>
+        <span class="price">14€</span>
+      </article>
+      <article class="pizza-card reveal-up" style="--d:3">
+        <div class="pizza-icon pizza-quattro" aria-hidden="true"></div>
+        <h3>Quattro Formaggi</h3>
+        <p>Gorgonzola, provolone, parmesano 24 meses, mozzarella, nueces.</p>
+        <span class="price">15€</span>
+      </article>
+      <article class="pizza-card reveal-up" style="--d:4">
+        <div class="pizza-icon pizza-burrata" aria-hidden="true"></div>
+        <h3>Burrata e Pomodorini</h3>
+        <p>Burrata cremosa, tomates cherry asados, pesto de albahaca, piñones.</p>
+        <span class="price">17€</span>
+      </article>
+      <article class="pizza-card reveal-up" style="--d:5">
+        <div class="pizza-icon pizza-nduja" aria-hidden="true"></div>
+        <h3>Salsiccia e Friarielli</h3>
+        <p>Salchicha italiana, friarielli salteados, provola, pimienta negra.</p>
+        <span class="price">15€</span>
+      </article>
+    </div>
+
+    <div class="menu-cta reveal-up">
+      <button class="btn btn-outline" id="openMenuModal">Ver carta completa</button>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <p class="eyebrow center light">Por qué Il Forno</p>
+    <h2 class="section-title center light">Cocinamos como se hacía antes</h2>
+    <div class="features-grid">
+      <div class="feature reveal-up">
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2C9 6 6 9 6 13a6 6 0 0012 0c0-2.5-1-4-2-5.5.3 2-1 3-2 3-1.5 0-1.7-2-.5-4.5-1.3 0-2.3-1-1.5-4z" fill="currentColor"/></svg>
+        </div>
+        <h3>Horno de leña real</h3>
+        <p>Encina seca, sin gas ni atajos. 90 segundos de cocción a 600°C.</p>
+      </div>
+      <div class="feature reveal-up" style="--d:1">
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Masa de 48 horas</h3>
+        <p>Fermentación lenta en frío. Más ligera, más digestiva, más sabor.</p>
+      </div>
+      <div class="feature reveal-up" style="--d:2">
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 20c4-10 12-10 16-16-2 8-2 16-16 16z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Terraza con parra</h3>
+        <p>Cenas al aire libre bajo la parra, con velas y música en directo los jueves.</p>
+      </div>
+      <div class="feature reveal-up" style="--d:3">
+        <div class="feature-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M6 21c0-3.5 2.7-6 6-6s6 2.5 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Pet friendly</h3>
+        <p>Tu perro también es bienvenido en la terraza, con su propio bowl de agua.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ambiente" id="ambiente">
+    <p class="eyebrow center">Ambiente</p>
+    <h2 class="section-title center">Lo que dicen en nuestras mesas</h2>
+
+    <div class="testimonials" id="testimonials">
+      <div class="testimonial-track" id="testimonialTrack">
+        <blockquote class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"La mejor Margherita que he comido fuera de Nápoles. El borde de la masa es una pasada."</p>
+          <cite>— Laura M.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"Reservamos para 8 personas un sábado y todo perfecto. La Diavola pica justo lo que debe."</p>
+          <cite>— Marc S.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p>"La terraza con la parra en verano es mágica. Llevamos al perro y se sintió tan bienvenido como nosotros."</p>
+          <cite>— Elena R.</cite>
+        </blockquote>
+      </div>
+      <div class="testimonial-controls">
+        <button class="t-arrow" id="tPrev" aria-label="Anterior">‹</button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-arrow" id="tNext" aria-label="Siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservas" id="reservas">
+    <div class="reservas-grid">
+      <div class="reservas-info reveal-left">
+        <p class="eyebrow">Te esperamos</p>
+        <h2>Reserva tu mesa</h2>
+        <p class="reservas-lead">Rellena el formulario y confírmalo por WhatsApp o email en un clic. Si lo prefieres, llámanos directamente.</p>
+
+        <a href="tel:+34910456789" class="call-block">
+          <span class="call-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.2 1.1L6.6 10.8z" fill="currentColor"/></svg>
+          </span>
+          <span>
+            <strong>+34 910 45 67 89</strong>
+            <small>Toca para llamar directamente</small>
+          </span>
+        </a>
+
+        <dl class="hours">
+          <div><dt>Martes – Viernes</dt><dd>13:00–16:00 / 20:00–23:30</dd></div>
+          <div><dt>Sábado – Domingo</dt><dd>13:00–16:30 / 20:00–00:00</dd></div>
+          <div><dt>Lunes</dt><dd>Cerrado</dd></div>
+        </dl>
+
+        <div class="map-embed">
+          <iframe title="Ubicación de Il Forno" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-3.706%2C40.415%2C-3.690%2C40.423&layer=mapnik&marker=40.419%2C-3.698" style="border:0"></iframe>
+        </div>
+      </div>
+
+      <div class="reservas-form-wrap reveal-right">
+        <form id="reservaForm" class="reserva-form" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="rNombre">Nombre*</label>
+              <input type="text" id="rNombre" name="nombre" required autocomplete="name" placeholder="Tu nombre">
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="rTelefono">Teléfono*</label>
+              <input type="tel" id="rTelefono" name="telefono" required autocomplete="tel" placeholder="600 123 456">
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="rEmail">Email</label>
+            <input type="email" id="rEmail" name="email" autocomplete="email" placeholder="tucorreo@ejemplo.com">
+            <span class="field-error"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="rFecha">Fecha*</label>
+              <input type="date" id="rFecha" name="fecha" required>
+              <span class="field-error"></span>
+            </div>
+            <div class="field">
+              <label for="rHora">Hora*</label>
+              <select id="rHora" name="hora" required>
+                <option value="">Selecciona</option>
+                <optgroup label="Comida">
+                  <option>13:00</option><option>13:30</option><option>14:00</option>
+                  <option>14:30</option><option>15:00</option><option>15:30</option>
+                </optgroup>
+                <optgroup label="Cena">
+                  <option>20:00</option><option>20:30</option><option>21:00</option>
+                  <option>21:30</option><option>22:00</option><option>22:30</option><option>23:00</option>
+                </optgroup>
+              </select>
+              <span class="field-error"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="rPersonas">Número de comensales*</label>
+            <div class="stepper">
+              <button type="button" class="stepper-btn" id="stepperMinus" aria-label="Restar">−</button>
+              <input type="number" id="rPersonas" name="personas" min="1" max="12" value="2" required readonly>
+              <button type="button" class="stepper-btn" id="stepperPlus" aria-label="Sumar">+</button>
+            </div>
+            <span class="field-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="rNotas">Peticiones especiales</label>
+            <textarea id="rNotas" name="notas" rows="2" placeholder="Alergias, celebraciones, terraza..."></textarea>
+          </div>
+
+          <input type="text" name="empresa" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-actions" id="formActions">
+            <button type="submit" class="btn btn-primary btn-block" id="submitReserva">Solicitar reserva</button>
+          </div>
+
+          <div class="reserva-success" id="reservaSuccess" hidden>
+            <div class="success-check" aria-hidden="true">
+              <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none"/><path fill="none" d="M14 27l7 7 17-17"/></svg>
+            </div>
+            <p><strong>¡Casi listo!</strong> Confirma tu solicitud por el canal que prefieras y te responderemos para cerrar la mesa.</p>
+            <div class="confirm-buttons">
+              <a href="#" id="whatsappConfirm" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-2-1.2-.7-.6-1.2-1.4-1.4-1.6-.1-.2 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.2-.3.2-.4.1-.2 0-.4 0-.5s-.6-1.4-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.5-.3z"/></svg>
+                WhatsApp
+              </a>
+              <a href="#" id="emailConfirm" class="btn btn-outline">Email</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="contacto">
+  <div class="footer-grid">
+    <div>
+      <div class="brand brand-footer">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="26" height="26"><path d="M24 4c-2 6-9 9-9 17a9 9 0 0018 0c0-4-2-6-3-8 .5 3-1 5-2.5 5C29 18 30 13 27 8c0 3-1 4-2.5 3C23 9 25 6 24 4z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-word">Il Forno</span>
+      </div>
+      <p>Calle del Olivo 24, 28010 Madrid</p>
+      <p>reservas@ilforno.es</p>
+      <a href="tel:+34910456789">+34 910 45 67 89</a>
+    </div>
+    <div>
+      <h4>Horario</h4>
+      <p>Mar–Vie 13:00–16:00 / 20:00–23:30</p>
+      <p>Sáb–Dom 13:00–16:30 / 20:00–00:00</p>
+      <p>Lunes cerrado</p>
+    </div>
+    <div>
+      <h4>Síguenos</h4>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Facebook" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M14 8.5h2.5V5H14c-2 0-3.5 1.5-3.5 3.5V11H8v3.5h2.5V21H14v-6.5h2.3l.4-3.5h-2.7V9c0-.4.4-1 1-1z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Il Forno. Hecho con harina, fuego y paciencia.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+
+<div class="modal-backdrop" id="menuModalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="menuModalTitle">
+    <button class="modal-close" id="closeMenuModal" aria-label="Cerrar">✕</button>
+    <h3 id="menuModalTitle">Carta completa</h3>
+    <div class="modal-cols">
+      <div>
+        <h4>Entrantes</h4>
+        <ul class="modal-list">
+          <li><span>Focaccia al romero</span><span>6€</span></li>
+          <li><span>Burrata con anchoas</span><span>9€</span></li>
+          <li><span>Tabla de embutidos</span><span>13€</span></li>
+        </ul>
+        <h4>Pastas</h4>
+        <ul class="modal-list">
+          <li><span>Cacio e pepe</span><span>12€</span></li>
+          <li><span>Tagliatelle al ragù</span><span>14€</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Postres</h4>
+        <ul class="modal-list">
+          <li><span>Tiramisú de la casa</span><span>6€</span></li>
+          <li><span>Panna cotta de frutos rojos</span><span>6€</span></li>
+        </ul>
+        <h4>Bebidas</h4>
+        <ul class="modal-list">
+          <li><span>Copa de Chianti</span><span>5€</span></li>
+          <li><span>Agua con gas</span><span>3€</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
